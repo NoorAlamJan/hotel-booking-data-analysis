@@ -1,97 +1,56 @@
-# CO2 Emissions Data Mining Project 🌍
+# Hotel Booking Data Analysis 🏨📊
 
-This project analyzes CO2 emissions data using data mining and machine learning techniques.
+A comprehensive Exploratory Data Analysis (EDA) project focused on hotel booking datasets using Python, data visualization, and statistical analysis techniques.
+
+This project explores customer booking behavior, cancellation trends, seasonal demand patterns, and hospitality business insights to support data-driven decision-making in the tourism and hotel industry.
 
 ---
 
-# Project Overview
+# 📌 Project Overview
 
-The notebook performs:
+This analysis investigates:
 
-- Data loading and preprocessing
+- Hotel reservation patterns
+- Booking cancellation behavior
+- Seasonal trends in customer demand
+- Customer demographics and preferences
+- Lead time analysis
+- Market segment performance
+- Hospitality business intelligence insights
+
+The project demonstrates practical applications of data analytics and visualization within the hospitality sector.
+
+---
+
+# 🚀 Features
+
+- Data cleaning and preprocessing
 - Exploratory Data Analysis (EDA)
-- Data visualization
-- Feature engineering
-- Machine learning modeling
-- Evaluation and interpretation
-
-The goal is to understand patterns in CO2 emissions and build predictive insights using data mining workflows.
+- Booking cancellation analysis
+- Correlation analysis
+- Trend and pattern visualization
+- Customer behavior insights
+- Statistical summaries
+- Hospitality analytics dashboards
 
 ---
 
-# Files Included
+# 🧰 Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-Learn
+- Jupyter Notebook
+
+---
+
+# 📂 Project Structure
 
 ```bash
 .
-├── CO2_Final_Notebook_Data_Mining_Final.ipynb
+├── Copy_of_Hotel_Booking_Data_Analysis.ipynb
 ├── README.md
 └── requirements.txt
-```
-
----
-
-# Technologies Used
-
-- matplotlib
-- numpy
-- pandas
-- seaborn
-
-
----
-
-# Installation
-
-## 1. Clone Repository
-
-```bash
-git clone https://github.com/yourusername/co2-data-mining-project.git
-cd co2-data-mining-project
-```
-
-## 2. Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
----
-
-# Running the Project
-
-Open the notebook:
-
-```bash
-jupyter notebook
-```
-
-Then run:
-
-```bash
-CO2_Final_Notebook_Data_Mining_Final.ipynb
-```
-
----
-
-# Project Features
-
-- CO2 emissions analysis
-- Statistical exploration
-- Data visualization
-- Predictive modeling
-- Machine learning evaluation
-
----
-
-# Future Improvements
-
-- Add more datasets
-- Improve model accuracy
-- Deploy as web application
-- Add dashboard visualizations
-
----
-
-# License
-
-This project is for educational and research purposes.
